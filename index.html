@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List</h1>
+            <p class="subtitle">Organizá tu día</p>
+        </header>
+
+        <section>
+            <form id="form">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" type="text" placeholder="Ej: Estudiar para el parcial">
+                </div>
+                <div>
+                    <label for="descripcion">Descripción</label>
+                    <textarea id="descripcion" placeholder="Detalles opcionales..." rows="4"></textarea>
+                </div>
+                <div>
+                    <label for="importancia">Grado de Importancia</label>
+                    <select name="importancia" id="importancia">
+                        <option value="Urgente">🔴 Urgente</option>
+                        <option value="Importante">🟠 Importante</option>
+                        <option value="Medio">🟣 Medio</option>
+                        <option value="Bajo">⚫ Bajo</option>
+                    </select>
+                </div>
+                <button type="submit">+ Agregar tarea</button>
+            </form>
+        </section>
+
+        <div id="tareas">
+
+        </div>
+    </div>
+</body>
+
+</html>
